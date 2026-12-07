@@ -5,108 +5,136 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy – Infinity Agency</title>
 <style>
-  :root {
-    color-scheme: light dark;
-    --bg: #ffffff; --text: #1c1c1e; --muted: #6e6e73; --line: #e5e5ea; --accent: #c2186b; --note: #fff4d6;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg: #000000; --text: #f5f5f7; --muted: #98989d; --line: #2c2c2e; --accent: #ff4d9d; --note: #3a3000; }
-  }
-  body { margin: 0; background: var(--bg); color: var(--text);
-    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; }
-  main { max-width: 720px; margin: 0 auto; padding: 32px 20px 80px; }
-  h1 { font-size: 32px; margin: 0 0 4px; }
-  h2 { font-size: 21px; margin: 36px 0 8px; padding-top: 8px; border-top: 1px solid var(--line); }
-  p, li { margin: 8px 0; }
-  ul { padding-left: 22px; }
-  .muted { color: var(--muted); }
-  .todo { background: var(--note); padding: 14px 16px; border-radius: 10px; font-size: 15px; }
-  a { color: var(--accent); }
-  nav { margin-bottom: 24px; font-size: 15px; }
+:root { color-scheme: light dark; --bg:#fff; --text:#1c1c1e; --muted:#65656b; --line:#e5e5ea; --accent:#b01768; --panel:#faf5fa; }
+@media (prefers-color-scheme:dark) { :root { --bg:#100d16; --text:#f5f5f7; --muted:#b4aebd; --line:#342b40; --accent:#ff83bf; --panel:#1b1425; } }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif; }
+main { max-width:760px; margin:0 auto; padding:32px 20px 64px; }
+nav { margin-bottom:28px; font-size:15px; }
+h1 { font-size:clamp(30px,6vw,40px); line-height:1.15; margin:0 0 8px; }
+h2 { font-size:22px; line-height:1.35; margin:36px 0 10px; padding-top:12px; border-top:1px solid var(--line); scroll-margin-top:16px; }
+p,li { margin:8px 0; } ul,ol { padding-left:24px; }
+a { color:var(--accent); overflow-wrap:anywhere; text-underline-offset:3px; }
+a:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
+.muted { color:var(--muted); font-size:15px; }
+.brand { color:var(--accent); font-weight:750; letter-spacing:.06em; font-size:14px; text-transform:uppercase; }
+.summary { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:16px 20px; margin:24px 0; }
+.summary h2 { border:0; padding:0; margin:0 0 8px; font-size:18px; }
+footer { border-top:1px solid var(--line); margin-top:40px; padding-top:18px; }
+@media print { body { color:#000; background:#fff; font-size:11pt; } main { max-width:none; padding:0; } nav { display:none; } h2 { break-after:avoid; } }
 </style>
 </head>
 <body>
 <main>
-  <nav><a href="index.html">Infinity Agency</a> · <a href="support.html">Support</a></nav>
-
-  <h1>Privacy Policy</h1>
-  <p class="muted">Infinity Agency app &middot; Last updated: 5 December 2026</p>
-
-
-  <p>This policy explains what information the Infinity Agency app (“the app”) collects, how it is used, and the choices you have. The app is run by Thijs Smeets, trading as Infinity Agency (“we”, “us”), a creator agency based in Rotterdam, the Netherlands.</p>
-
-  <h2>Who the app is for</h2>
-  <p>The app is for creators who work with us. Accounts are created by our team. The app is not intended for children under 13, and we do not knowingly collect information from them.</p>
-
-  <h2>Information we collect</h2>
-  <ul>
-    <li><strong>Account details.</strong> Your login username and password. Passwords are stored in a protected, hashed form by our backend provider, so we cannot read them.</li>
-    <li><strong>Your public TikTok profile information.</strong> If we add your TikTok username to your account, we look up information that is already public on your TikTok profile, such as your display name, bio, profile photo link, follower count, likes count, and video count. We show it back to you in the app.</li>
-    <li><strong>Your LIVE performance numbers.</strong> As your agency, we receive reports through TikTok LIVE Backstage. We import a few figures from them for each creator, such as diamonds, valid LIVE days, and LIVE hours for a month, and show them to you in the app next to the targets we set.</li>
-    <li><strong>Messages and requests you send us.</strong> Anything you write in the Contact section, our replies, password help requests (which contain your username), and account deletion requests.</li>
-    <li><strong>Applications.</strong> If you apply to join, we collect the name, email address, and TikTok username you enter on the application form.</li>
-    <li><strong>Your answers to events and LIVE slots.</strong> When you tap “I’m in” on an event, or answer Yes, Maybe, or No for a LIVE slot or battle, we save your answer so the agency can plan.</li>
-    <li><strong>Notification address.</strong> If you allow notifications, a device token from Apple that lets us send you alerts, such as a reply to your message or news, event, and schedule announcements.</li>
-    <li><strong>Settings stored on your phone.</strong> Your Face ID preference, the tips you have saved, and which news and events you have seen. These stay on your device and are not sent to us. Face ID scans are handled by your phone and are never available to us.</li>
-    <li><strong>Calendar.</strong> If you tap “Add to calendar” on an event, the app saves that event to your calendar. It can only add events. It cannot read what is in your calendar.</li>
-  </ul>
-  <p>We do not use advertising, we do not track you across other apps or websites, and the app contains no analytics or advertising tools.</p>
-
-  <h2>How we use information</h2>
-  <ul>
-    <li>To let you log in and use the app.</li>
-    <li>To show you news, events, tips, your own profile details, and your own performance numbers.</li>
-    <li>To read and answer your messages and requests, including helping you if you forget your password.</li>
-    <li>To review applications and contact applicants.</li>
-    <li>To plan events and LIVE schedules using your answers.</li>
-    <li>To send notifications you have allowed.</li>
-    <li>To keep the app secure and working.</li>
-  </ul>
-
-  <h2>Who we share information with</h2>
-  <p>We do not sell your personal information. We use a small number of service providers who handle information on our behalf:</p>
-  <ul>
-    <li><strong>Supabase</strong>, which hosts our database and login system.</li>
-    <li><strong>Apple</strong>, which delivers push notifications to your phone.</li>
-    <li><strong>Apify</strong>, a service we use to look up the public TikTok profile information described above.</li>
-  </ul>
-  <p>We may also share information if the law requires it, or to protect our rights, our creators, or others.</p>
-
-  <h2>Who can see your information</h2>
-  <p>Other creators cannot see your profile, numbers, messages, or account details in the app. Our agency team can see the information described above, because they manage the accounts and answer messages.</p>
-
-  <h2>How long we keep it</h2>
-  <p>We keep your information while your account is active and for as long as needed to run our agency. Applications that are declined are deleted when we no longer need them. When your account is deleted, we delete the information stored with it, except anything we must keep by law.</p>
-
-  <h2>Your choices and rights</h2>
-  <ul>
-    <li><strong>Notifications:</strong> turn them off any time in your phone’s Settings.</li>
-    <li><strong>Face ID:</strong> turn it on or off in the app under Settings.</li>
-    <li><strong>Change your password:</strong> in the app under Settings.</li>
-    <li><strong>Delete your account and data:</strong> use “Request account deletion” in the app under Settings, or email us.</li>
-    <li><strong>Access or correct your information:</strong> email us and we will help.</li>
-  </ul>
-  <p>Because we are based in the European Union, the EU General Data Protection Regulation (GDPR) applies to how we handle your information. Under it, you have the right to access your data, have it corrected or deleted, restrict or object to how we use it, receive a copy of it in a common format, and withdraw any consent you gave. Contact us and we will respond. If you are unhappy with how we handle your information, you can also complain to the Dutch Data Protection Authority (Autoriteit Persoonsgegevens) at <a href="https://autoriteitpersoonsgegevens.nl">autoriteitpersoonsgegevens.nl</a>, or to the authority in your own country.</p>
-
-  <h2>Why we are allowed to use your information</h2>
-  <ul>
-    <li><strong>To run your account and the agency relationship</strong> (your account, profile, numbers, messages, and password help), because it is needed to provide the app and our services to you.</li>
-    <li><strong>To review applications</strong>, because you asked us to when you applied.</li>
-    <li><strong>For notifications</strong>, based on your consent. You can withdraw it any time in your phone’s Settings.</li>
-    <li><strong>To keep the app secure and working</strong>, because we have a legitimate interest in doing so.</li>
-  </ul>
-
-  <h2>Where your information is processed</h2>
-  <p>Our service providers may process information outside the European Economic Area, including in the United States. Where this happens, we rely on the safeguards the law allows, such as standard contractual clauses or approved data privacy frameworks.</p>
-
-  <h2>Security</h2>
-  <p>We use reasonable measures to protect your information, including encrypted connections and access rules that limit who can read what. No system is completely secure, so we cannot guarantee absolute security.</p>
-
-  <h2>Changes to this policy</h2>
-  <p>We may update this policy from time to time. The date at the top shows when it last changed. If we make important changes, we will tell you in the app.</p>
-
-  <h2>Contact us</h2>
-  <p>Questions or requests about your information: <a href="mailto:ThijsSmeets21@proton.me">ThijsSmeets21@proton.me</a></p>
+<nav aria-label="Website navigation"><a href="index.html">Infinity Agency</a> · <a href="support.html">Support</a></nav>
+<p class="brand">∞ Infinity Agency</p>
+<h1>Privacy Policy</h1>
+<p class="muted">Infinity Agency app · Last updated: 7 December 2026</p>
+<p>This policy explains how Infinity Agency handles personal information when you use our app, apply to join our agency or contact our team. We explain what we collect, where it comes from, why we use it, who receives it and how you can exercise your privacy rights.</p>
+<section class="summary" aria-labelledby="overview">
+<h2 id="overview">Privacy at a glance</h2>
+<ul>
+<li>Our app is designed for approved creators and authorised agency staff.</li>
+<li>We do not sell personal information or use the app for advertising or cross-app tracking.</li>
+<li>Public TikTok profile retrieval is optional and requires your explicit permission.</li>
+<li>You can request deletion of your account through Settings or by contacting us.</li>
+</ul>
+</section>
+<h2 id="controller">1. Who we are</h2>
+<p>The controller responsible for personal information handled by the app is Thijs Smeets, trading as Infinity Agency, a creator agency based in Rotterdam, the Netherlands (referred to as “Infinity Agency”, “we”, “us” or “our”).</p>
+<p>For privacy questions, requests or information about our processing, email <a href="mailto:ThijsSmeets21@proton.me">ThijsSmeets21@proton.me</a>.</p>
+<h2 id="eligibility">2. Who can use the app</h2>
+<p>Infinity Agency provides account-based services for creators working with our agency. Our team creates and manages approved accounts. There is no unrestricted public account registration, although prospective creators may submit an application to join.</p>
+<p>The app is not directed at children under 13, and we do not knowingly collect their personal information. Creators must also meet the applicable age and eligibility requirements of TikTok and our agency for the LIVE activities in which they participate. If you believe a child has provided information inappropriately, please contact us so we can investigate and delete it where required.</p>
+<h2 id="collection">3. Information we collect and its sources</h2>
+<ul>
+<li><strong>Account and authentication information:</strong> login username, internal account identifiers and authentication information used to sign in and manage account access. Our authentication provider processes passwords and stores password hashes rather than readable passwords.</li>
+<li><strong>Public TikTok profile information:</strong> the TikTok username associated with your creator account and publicly visible details retrieved from TikTok, such as display name, biography, profile image URL, follower totals, likes totals and video totals. See section 5 for permission and withdrawal.</li>
+<li><strong>Creator performance records:</strong> monthly diamond totals, valid LIVE days, LIVE hours and related agency targets. These figures originate from reports provided through TikTok LIVE Backstage and are imported by our agency.</li>
+<li><strong>Support and communications:</strong> messages you send via the Contact section, replies from staff, password assistance requests, account deletion requests and the information you choose to include.</li>
+<li><strong>Creator applications:</strong> the name, email and TikTok username you submit when applying to join, and information necessary to assess and respond to your application.</li>
+<li><strong>Event and scheduling responses:</strong> participation decisions for events, battles and scheduled LIVE sessions, including Yes, Maybe and No responses.</li>
+<li><strong>Notifications:</strong> when notifications are enabled, an Apple push notification device token associated with your account and the information necessary to deliver relevant agency alerts.</li>
+<li><strong>Technical and security information:</strong> authentication, request and error records that may be generated by our backend or service providers when delivering or securing the service, such as timestamps, IP addresses and request identifiers.</li>
+</ul>
+<p>Some information comes directly from you, some is created by our agency as part of managing your account, and some comes from TikTok or our technology providers. We use only the information necessary for the purposes described here.</p>
+<h2 id="purposes">4. Why we use information and our legal bases</h2>
+<p>We process personal information under the EU General Data Protection Regulation (GDPR), including the following legal bases where applicable:</p>
+<ul>
+<li><strong>Contract or steps requested before entering a contract (Article 6(1)(b)):</strong> to assess your application, establish and administer the creator relationship, authenticate your account, provide agreed agency services, manage support, coordinate events and schedules, and display performance information necessary for those services.</li>
+<li><strong>Consent (Article 6(1)(a)):</strong> to retrieve and display optional public TikTok profile information and to deliver optional push notifications. Consent can be withdrawn without affecting the lawfulness of earlier processing.</li>
+<li><strong>Legitimate interests (Article 6(1)(f)):</strong> to maintain a reliable service, investigate misuse, secure accounts, prevent fraud, manage operational records and resolve disputes, where these interests are not overridden by your rights and freedoms.</li>
+<li><strong>Legal obligations (Article 6(1)(c)):</strong> to comply with applicable laws, respond to valid legal requests and meet obligations concerning personal information.</li>
+</ul>
+<p>Account and authentication information is necessary to use the account-based app. Application information is necessary if you want us to assess an application. Without the necessary account or application information we may be unable to provide those services. Optional profile retrieval, push notifications, Face ID and calendar features can be declined without losing access to unrelated core features.</p>
+<h2 id="tiktok">5. TikTok information, permission and withdrawal</h2>
+<p>With your explicit permission, we use Apify to retrieve the public information associated with your TikTok username for display in your Infinity Agency account. We provide the username or profile URL to the retrieval service, which obtains the available public profile details. Public visibility alone is not treated as your consent.</p>
+<p>We do not request your TikTok password through this feature, access your private TikTok messages or use the profile retrieval service to post to your TikTok account. We do not use the retrieved information to sell followers, likes or engagement.</p>
+<p>Separately, as part of our creator relationship, we receive performance reports through TikTok LIVE Backstage. These reports are used to display your monthly performance and support agency planning. We seek your explicit permission to collect and display personal information from these external sources in the app, in addition to relying on the appropriate GDPR legal basis for the underlying agency services.</p>
+<p>You may decline optional profile retrieval or withdraw permission at any time by emailing our privacy contact. We will stop future optional profile retrieval, instruct our providers to delete relevant information where applicable and remove stored profile data that is no longer needed or lawfully retained. You can also contact us to withdraw permission for importing or displaying externally sourced performance data in the app; this does not necessarily affect records we lawfully need to retain separately to administer our agency relationship or comply with the law.</p>
+<p>We do not treat acceptance of this privacy policy by itself as explicit consent. Permissions must be obtained separately. TikTok's own services and your TikTok account are governed by its own <a href="https://www.tiktok.com/legal/">terms and privacy information</a>.</p>
+<h2 id="device">6. Device permissions and local information</h2>
+<ul>
+<li><strong>Notifications:</strong> Apple Push Notification service delivers alerts such as agency announcements, schedule updates and support replies. You can disable notifications through iOS Settings and contact us to request removal of your stored notification token.</li>
+<li><strong>Face ID:</strong> biometric authentication is optional and managed by Apple's operating system. We receive an authentication result, not your face scan or biometric template. Your Face ID preference stays on your device.</li>
+<li><strong>Calendar:</strong> when you choose Add to calendar, the app requests the access needed to save the selected event. The app is designed to add events, not read your existing calendar. You can manage calendar permissions in iOS Settings.</li>
+<li><strong>Local preferences:</strong> saved tips and which news or events you have already viewed are stored on your device, rather than sent to our agency, as described by the app's current design.</li>
+</ul>
+<p>We do not use advertising or analytics tools in the app and do not track your activity across other companies' apps or websites for advertising purposes. Operational logs used for security or service delivery are distinct from advertising tracking.</p>
+<h2 id="sharing">7. Who receives your information</h2>
+<p>Access to account data, creator performance and support communications is intended to be limited to you and authorised agency staff who need it for their work. Other creators are not intended to have access to your private account records, performance figures or support messages.</p>
+<p>We use the following providers to deliver the service:</p>
+<ul>
+<li><strong>Supabase:</strong> authentication, database hosting and backend services. It processes the account and app records necessary to provide these services. <a href="https://supabase.com/privacy">Supabase privacy information</a>.</li>
+<li><strong>Apify:</strong> public TikTok profile retrieval, including the requested username or URL and resulting profile information. The service uses a third-party Actor to perform the retrieval. <a href="https://docs.apify.com/legal/privacy-policy">Apify privacy information</a>.</li>
+<li><strong>Apple:</strong> push notification delivery and device-level functionality, including the handling of notification tokens and delivery information as necessary. <a href="https://www.apple.com/legal/privacy/">Apple privacy information</a>.</li>
+</ul>
+<p>We require third parties receiving app user data to provide protection equivalent to that described in this policy and required by applicable privacy law and Apple's App Store Review Guidelines. Where a provider processes information on our behalf, we require appropriate processing terms, confidentiality, security and deletion obligations. We share only the information reasonably needed for the relevant service.</p>
+<p>We may also disclose information to competent authorities when legally required or to appropriate recipients when necessary and lawful to protect rights, safety, prevent misuse or resolve legal claims. We do not sell personal information or share it with data brokers or advertising networks.</p>
+<h2 id="transfers">8. International processing</h2>
+<p>Our agency is based in the Netherlands. Our technology providers and their subprocessors may handle information outside the European Economic Area (EEA), including in the United States.</p>
+<p>Where the GDPR applies to an international transfer, we require a valid transfer mechanism, such as an applicable European Commission adequacy decision or standard contractual clauses with any additional safeguards necessary for the transfer. You may contact us to request details of the countries involved, the safeguards used for your data and a copy of the relevant safeguards, subject to lawful limitations.</p>
+<h2 id="retention">9. How long we retain information</h2>
+<p>We retain identifiable information only for as long as necessary for the purposes described in this policy. Retention is determined by the type of record, the status of the creator relationship, outstanding support needs, security requirements and applicable legal obligations.</p>
+<ul>
+<li><strong>Account, performance and scheduling records:</strong> while the account or agency relationship is active and thereafter only where needed to close the relationship, resolve outstanding matters or meet lawful retention obligations.</li>
+<li><strong>Optional TikTok profile data:</strong> while permission remains valid and the profile feature is in use; data no longer needed after withdrawal or account closure is removed subject to applicable legal exceptions.</li>
+<li><strong>Applications:</strong> while an application is being considered, then only for the period needed to communicate the outcome and resolve any related outstanding matters. Unsuccessful application information is deleted when those purposes end unless another lawful reason for retention applies.</li>
+<li><strong>Messages and requests:</strong> for the time necessary to provide support, resolve the request and document any outstanding legal or operational obligations.</li>
+<li><strong>Notification tokens:</strong> while required for enabled notification delivery; tokens that are no longer needed are removed, including following account deletion.</li>
+<li><strong>Security records and backups:</strong> for the limited period needed for security, disaster recovery and the applicable provider's backup rotation. Residual backup copies may remain until scheduled expiry and must not be used for ordinary service operations after deletion.</li>
+<li><strong>Legally required records:</strong> for the retention period required by applicable law or while necessary for the establishment, exercise or defence of legal claims.</li>
+</ul>
+<p>You can request further details about retention periods applicable to your records by contacting us.</p>
+<h2 id="deletion">10. Account and data deletion</h2>
+<p>To request permanent deletion of your Infinity Agency account, open <strong>Settings → Request account deletion</strong> in the app, or email <a href="mailto:ThijsSmeets21@proton.me?subject=Infinity%20Agency%20account%20deletion">ThijsSmeets21@proton.me</a>. We may reasonably verify your identity to prevent unauthorised deletion.</p>
+<p>We process verified requests without undue delay and communicate the outcome and expected completion timeframe. Deletion includes the login account and associated personal information no longer required for lawful purposes, such as stored profile details, app performance records, notification tokens and support information. We will also arrange deletion by relevant processors where required. Limited records may be retained where a legal exception applies; we will explain relevant limitations when responding.</p>
+<p>Backup copies may remain for a limited time until their normal expiry. If a backup is restored, deletion requests must continue to be respected. Deleting the app from your device or signing out does not by itself delete your account. Deleting your Infinity Agency account does not delete your separate TikTok account.</p>
+<h2 id="rights">11. Your privacy rights and choices</h2>
+<p>Depending on the circumstances, GDPR gives you the right to:</p>
+<ul>
+<li>Access personal information we hold about you and obtain information about its processing.</li>
+<li>Correct inaccurate information or complete incomplete information.</li>
+<li>Request erasure of your information where the legal conditions are met.</li>
+<li>Restrict processing or object to processing based on legitimate interests.</li>
+<li>Receive eligible information in a structured, commonly used, machine-readable format and transmit it to another controller.</li>
+<li>Withdraw consent at any time without affecting the legality of processing before withdrawal.</li>
+<li>Complain to a competent data protection supervisory authority.</li>
+</ul>
+<p>You can also change your password or Face ID preference in the app's Settings, disable notifications in iOS Settings or contact us to update your information or withdraw permissions.</p>
+<p>To exercise your rights, email <a href="mailto:ThijsSmeets21@proton.me">ThijsSmeets21@proton.me</a>. Under the GDPR, we respond without undue delay and ordinarily within one month of receiving your request. If the law permits an extension due to complexity or the number of requests, we will inform you within that first month and explain why. Rights requests are normally free of charge, subject to applicable legal exceptions.</p>
+<p>You may lodge a complaint with the Dutch Data Protection Authority (Autoriteit Persoonsgegevens) at <a href="https://autoriteitpersoonsgegevens.nl/en/submitting-a-tip-off-or-a-complaint-to-the-dutch-dpa">autoriteitpersoonsgegevens.nl</a> or with another competent authority, including in the EU country where you live or work.</p>
+<h2 id="security">12. Security</h2>
+<p>We use reasonable technical and organisational safeguards appropriate to the risks of processing, including encrypted network connections, authentication and access controls intended to restrict information to authorised users. No system can guarantee absolute security. Please protect your credentials and let us know if you believe your account has been compromised.</p>
+<p>If a personal data breach occurs, we will assess it and notify the relevant authority and affected individuals when required by applicable law.</p>
+<h2 id="automated">13. Automated processing</h2>
+<p>The app displays creator statistics and targets to help creators and agency staff understand performance. These displays are not intended to make decisions producing legal or similarly significant effects solely through automated processing.</p>
+<h2 id="changes">14. Changes to this policy</h2>
+<p>We may revise this policy to reflect changes in our services, providers or legal obligations. The updated date at the top identifies the current version. We will notify users of material changes through the app or another appropriate channel and obtain fresh consent where required.</p>
+<h2 id="contact">15. Contact us</h2>
+<p><strong>Infinity Agency</strong><br>Thijs Smeets, trading as Infinity Agency<br>Rotterdam, the Netherlands<br>Privacy and support: <a href="mailto:ThijsSmeets21@proton.me">ThijsSmeets21@proton.me</a></p>
+<p>For general app assistance, visit our <a href="support.html">Support page</a>.</p>
+<footer class="muted">Infinity Agency · Privacy Policy</footer>
 </main>
 </body>
 </html>
